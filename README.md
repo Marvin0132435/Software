@@ -1,1 +1,1 @@
-# que aprendi
+# aprendi a crear un repositorio en github, di un repaso por conceptos que habia olvidado, aprendi sobre el frontend y el backend y mas que nada un sentido teorico, y la importancia de la programacion y estrategias o ideas para ser un buen programador
